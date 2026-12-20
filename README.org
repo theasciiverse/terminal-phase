@@ -1,3 +1,8 @@
+#+ATTR_HTML: :width 396
+[[https://asciiverse.sh][https://asciiverse.sh/img/logo.png]]
+
+Part of [[https://asciiverse.sh][Asciiverse]], a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, [[https://asciiverse.sh/get-av.html][av]]. To play this one: ~av install terminal-phase~
+
 #+TITLE: Terminal Phase
 
 * What is this?
